@@ -1,0 +1,22 @@
+# Build output
+out/
+build/
+CMakeFiles/
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.tlog
+*.recipe
+*.lastbuildstate
+*.sln
+*.slnx
+*.vcxproj
+*.vcxproj.filters
+
+# IDE
+.idea/
+.vs/
+
+# Game data
+.snake_neon_best.txt
